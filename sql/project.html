@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project: House Cup Report — SQL course — jSchools</title>
+  <meta name="description" content="Combine joins, filters, aggregates and sorting in one complete query.">
+  <meta name="theme-color" content="#fff9ee">
+  <meta property="og:title" content="Project: House Cup Report — SQL course — jSchools">
+  <meta property="og:description" content="Combine joins, filters, aggregates and sorting in one complete query.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/learn.css">
+</head>
+<body class="page lesson-page" data-page="lesson" data-course="sql" data-lesson="sql/project">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="../languages.html" aria-current="page">Languages</a><a href="../how-to-learn.html">How to learn</a><a href="../quiz-zone.html">Quiz Zone</a><a href="../code-lab.html">Code Lab</a>
+    </nav>
+    <div class="header-tools">
+      <button class="search-trigger" type="button" data-search-open>
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span class="search-trigger-label">Search</span><kbd>Ctrl K</kbd>
+      </button>
+      <span class="xp-pill" title="XP earned from completed lessons">
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg><span data-xp-count>0</span>&nbsp;XP
+      </span>
+      <button class="menu-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" data-nav-backdrop></div>
+<aside class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true" inert>
+  <p class="mobile-nav-label">Explore</p>
+  <a href="../index.html">Home <span aria-hidden="true">→</span></a><a href="../languages.html" aria-current="page">Languages <span aria-hidden="true">→</span></a><a href="../how-to-learn.html">How to learn <span aria-hidden="true">→</span></a><a href="../quiz-zone.html">Quiz Zone <span aria-hidden="true">→</span></a><a href="../code-lab.html">Code Lab <span aria-hidden="true">→</span></a>
+  <p class="mobile-nav-label">Popular courses</p>
+  <a href="../python/index.html">Python</a><a href="../javascript/index.html">JavaScript</a><a href="../web/index.html">HTML &amp; CSS</a><a href="../cpp/index.html">C++</a><a href="../csharp/index.html">C#</a><a href="../java/index.html">Java</a>
+  <a class="btn btn-primary btn-block" href="../languages.html">All languages</a>
+</aside>
+  <main id="main">
+<div class="course-shell" style="--accent:#0b7a8c;--soft:#e1f7f7">
+  <aside class="course-sidebar" id="courseSidebar" data-course-sidebar aria-label="SQL course lessons">
+    <div class="sidebar-card">
+      <a class="sidebar-course-head" href="index.html">
+        <span class="lang-logo" style="--accent:#0b7a8c;--soft:#e1f7f7">SQL</span>
+        <span>
+          <strong>SQL</strong>
+          <small>Foundation course</small>
+        </span>
+      </a>
+      <button class="sidebar-close" type="button" data-course-close aria-label="Close course menu">×</button>
+      <div class="sidebar-progress" data-course-progress="sql" data-total="8">
+        <div class="sidebar-progress-top">
+          <span>Your progress</span>
+          <span data-progress-text>0 / 8 done</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill"></div></div>
+      </div>
+      <nav aria-label="Lessons in this course">
+        <ol class="lesson-nav"><li><a class="lesson-link" href="intro.html" data-lesson-id="sql/intro"><span class="lesson-index">01</span><span>Welcome</span></a></li><li><a class="lesson-link" href="select.html" data-lesson-id="sql/select"><span class="lesson-index">02</span><span>SELECT</span></a></li><li><a class="lesson-link" href="where.html" data-lesson-id="sql/where"><span class="lesson-index">03</span><span>WHERE</span></a></li><li><a class="lesson-link" href="sorting.html" data-lesson-id="sql/sorting"><span class="lesson-index">04</span><span>Sorting</span></a></li><li><a class="lesson-link" href="change-data.html" data-lesson-id="sql/change-data"><span class="lesson-index">05</span><span>Change data</span></a></li><li><a class="lesson-link" href="aggregates.html" data-lesson-id="sql/aggregates"><span class="lesson-index">06</span><span>Summaries</span></a></li><li><a class="lesson-link" href="joins.html" data-lesson-id="sql/joins"><span class="lesson-index">07</span><span>Joins</span></a></li><li><a class="lesson-link is-current" href="project.html" data-lesson-id="sql/project" aria-current="page"><span class="lesson-index">08</span><span>Project</span></a></li></ol>
+      </nav>
+      <div class="sidebar-links">
+        <a href="index.html"><span>Course overview</span><span aria-hidden="true">→</span></a>
+        <a href="../quiz-zone.html"><span>Mixed quiz</span><span aria-hidden="true">→</span></a>
+        <a href="../glossary.html"><span>Glossary</span><span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" data-course-backdrop></div>
+
+  <div class="course-main">
+    <div class="course-topline">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../languages.html">Languages</a><span>/</span><a href="index.html">SQL</a><span>/</span><span aria-current="page">Project</span></nav>
+      <button class="course-menu-toggle" type="button" data-course-open aria-expanded="false" aria-controls="courseSidebar">
+        <span aria-hidden="true"></span> Lessons
+      </button>
+    </div>
+
+    <article class="lesson">
+      <header class="lesson-header">
+        <div class="lesson-kicker">
+          <span>SQL course</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Lesson 8 of 8</span>
+        </div>
+        <h1>Project: House Cup Report</h1>
+        <p class="lesson-goal">Combine joins, filters, aggregates and sorting in one complete query.</p>
+        <div class="lesson-meta">
+          <span class="pill">Beginner</span>
+          <span class="pill"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg> 9 min read</span>
+          <span class="pill"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 5.6L19 10l-5.3 1.4L12 17l-1.7-5.6L5 10l5.3-1.4L12 3Z"/><path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg> 8 of 8</span>
+        </div>
+      </header>
+
+      <div class="lesson-body">
+        <p class="lesson-lead">The House Cup needs a report: every house, how many coders it has, its total points and its motto, sorted from strongest to weakest.</p>
+<div class="callout callout-idea"><span class="callout-title">A project is several small queries in a trench coat</span><p>Build the report in pieces. Start with the join, add the grouping, add the totals, then sort. Each piece can be tested before the next is added.</p></div>
+<h2 class="anchor-heading" id="your-mission">Your mission</h2>
+<ul class="project-checklist"><li>Join students to houses so the motto and colour are available.</li><li>Group the rows by house.</li><li>Count the coders in each house.</li><li>Add up the points in each house.</li><li>Sort the houses from highest total to lowest.</li></ul>
+<h2 class="anchor-heading" id="the-query">The query</h2>
+<div class="code-card"><div class="code-card-head"><span class="code-label"><span class="code-dots"><span></span><span></span><span></span></span> house cup report</span><button class="copy-btn" type="button" data-copy aria-label="Copy code">Copy</button></div><pre><code><span class="tok-keyword">SELECT</span> h.name <span class="tok-keyword">AS</span> house,
+       h.motto,
+       <span class="tok-keyword">COUNT</span>(*) <span class="tok-keyword">AS</span> coders,
+       <span class="tok-keyword">SUM</span>(s.points) <span class="tok-keyword">AS</span> total_points,
+       <span class="tok-keyword">ROUND</span>(<span class="tok-keyword">AVG</span>(s.points), <span class="tok-number">1</span>) <span class="tok-keyword">AS</span> average_points
+<span class="tok-keyword">FROM</span> students <span class="tok-keyword">AS</span> s
+<span class="tok-keyword">INNER</span> <span class="tok-keyword">JOIN</span> houses <span class="tok-keyword">AS</span> h
+  <span class="tok-keyword">ON</span> s.house = h.name
+<span class="tok-keyword">GROUP</span> <span class="tok-keyword">BY</span> h.name, h.motto
+<span class="tok-keyword">ORDER</span> <span class="tok-keyword">BY</span> total_points <span class="tok-keyword">DESC</span>;</code></pre><div class="code-output"><div class="code-output-label">Output</div><pre><code>house  | motto       | coders | total_points | average_points
+Comet  | Aim high    | 2      | 270          | 135.0
+Rocket | Go further  | 2      | 205          | 102.5
+Nova   | Shine bright| 1      | 80           | 80.0</code></pre></div></div>
+<p>The join makes the motto available. GROUP BY creates one row per house. The aggregate functions count and add within each group. ORDER BY turns the report into a ranking.</p>
+<h2 class="anchor-heading" id="level-up">Level up</h2>
+<ul><li>Add a HAVING clause that shows only houses with at least two coders.</li><li>Calculate the gap between each house total and the leading total.</li><li>Add a new house row and a new student, then run the report again.</li><li>Write a second query that lists the top-scoring coder in each house.</li></ul>
+<div class="callout callout-warn"><span class="callout-title">GROUP BY needs every non-aggregated column</span><p>If you select h.motto but do not group by it, some databases will complain. Others may allow it with surprising results. Include it in GROUP BY.</p></div>
+<div class="callout callout-fun"><span class="callout-title">You did it!</span><p>You can now turn several related tables into a clear, sorted summary — the same kind of query that powers real dashboards and leaderboards.</p></div>
+      </div>
+
+      <section class="lesson-quiz" data-lesson-quiz>
+  <div class="quiz-heading">
+    <span class="quiz-badge" aria-hidden="true">★</span>
+    <h2>Quick quiz</h2>
+  </div>
+  <p class="quiz-intro">A couple of quick questions to check that the ideas have clicked. There is no timer and no penalty — mistakes are useful clues.</p>
+  <fieldset class="quiz-question" data-correct="0"><legend>Which clause creates one row per house in the report?</legend><div class="quiz-options"><label class="quiz-option"><input type="radio" name="q-project-1" id="q-project-1-0" value="0"><span>GROUP BY h.name</span></label><label class="quiz-option"><input type="radio" name="q-project-1" id="q-project-1-1" value="1"><span>ORDER BY total_points</span></label><label class="quiz-option"><input type="radio" name="q-project-1" id="q-project-1-2" value="2"><span>WHERE h.name</span></label><label class="quiz-option"><input type="radio" name="q-project-1" id="q-project-1-3" value="3"><span>SELECT h.name</span></label></div><div class="quiz-explain"><strong>Why:</strong> GROUP BY collects the joined rows into one group per house so the aggregate functions can summarise each group.</div></fieldset><fieldset class="quiz-question" data-correct="0"><legend>Why is the students table aliased as s?</legend><div class="quiz-options"><label class="quiz-option"><input type="radio" name="q-project-2" id="q-project-2-0" value="0"><span>To make columns shorter and clearer to reference</span></label><label class="quiz-option"><input type="radio" name="q-project-2" id="q-project-2-1" value="1"><span>Because SQL requires single-letter aliases</span></label><label class="quiz-option"><input type="radio" name="q-project-2" id="q-project-2-2" value="2"><span>To delete the students table</span></label><label class="quiz-option"><input type="radio" name="q-project-2" id="q-project-2-3" value="3"><span>To sort the table</span></label></div><div class="quiz-explain"><strong>Why:</strong> Aliases such as <code>s</code> and <code>h</code> shorten qualified column names and make the join easier to read.</div></fieldset>
+  <div class="quiz-actions">
+    <button class="btn btn-primary quiz-check" type="button">Check answers</button>
+    <p class="quiz-result" aria-live="polite"></p>
+  </div>
+</section>
+
+      <section class="lesson-complete-box">
+        <div>
+          <h2>Lesson finished?</h2>
+          <p>Mark it complete to earn 10 XP and keep your progress in this browser.</p>
+        </div>
+        <button class="btn btn-primary mark-done" type="button" data-mark-done="sql/project" aria-pressed="false">
+          <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.7"/></svg><span class="mark-label">Mark lesson complete</span>
+        </button>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link" href="joins.html">
+          <span class="pager-label">← Previous · Joins</span>
+          <strong>Joining tables</strong>
+        </a>
+        <a class="pager-link pager-link-next" href="index.html">
+          <span class="pager-label">Course complete →</span>
+          <strong>Back to the course overview</strong>
+        </a>
+      </nav>
+
+      <div style="margin-top:1.1rem"><a class="btn" href="../quiz-zone.html">Try the mixed quiz <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
+    </article>
+  </div>
+</div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+        <p>Big code adventures for curious kids. Learn real programming languages one tiny, friendly lesson at a time.</p>
+        <span class="footer-tag"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg> Free forever · No sign-up</span>
+      </div>
+      <div class="footer-column">
+        <h3>Popular courses</h3>
+        <ul><li><a href="../python/index.html">Python</a></li><li><a href="../javascript/index.html">JavaScript</a></li><li><a href="../web/index.html">HTML &amp; CSS</a></li><li><a href="../c/index.html">C</a></li><li><a href="../cpp/index.html">C++</a></li></ul>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../languages.html">All languages</a></li>
+          <li><a href="../how-to-learn.html">How to learn</a></li>
+          <li><a href="../quiz-zone.html">Quiz Zone</a></li>
+          <li><a href="../code-lab.html">Code Lab</a></li>
+          <li><a href="../glossary.html">Coding glossary</a></li>
+          <li><a href="../about.html">About jSchools</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>More courses</h3>
+        <ul><li><a href="../csharp/index.html">C#</a></li><li><a href="../java/index.html">Java</a></li><li><a href="../sql/index.html">SQL</a></li><li><a href="../cobol/index.html">COBOL</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> jSchools. Made for curious minds.</p>
+      <p>No cookies. No tracking. Just <span>code</span>.</p>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+  <div class="search-box">
+    <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+    <h2 class="sr-only" id="searchTitle">Search jSchools</h2>
+    <input id="searchInput" type="search" placeholder="Search lessons, languages, ideas…" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
+    <button class="search-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="search-body">
+    <p class="search-hint" id="searchHint">Popular starting points</p>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+  <script src="../assets/search-index.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

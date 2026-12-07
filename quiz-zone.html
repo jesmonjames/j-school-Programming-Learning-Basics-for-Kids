@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Zone — mixed coding quiz for kids — jSchools</title>
+  <meta name="description" content="Take a friendly twelve-question coding quiz mixing ideas from Python, JavaScript, HTML &amp; CSS, C, C++, C#, Java, SQL and COBOL.">
+  <meta name="theme-color" content="#fff9ee">
+  <meta property="og:title" content="Quiz Zone — mixed coding quiz for kids — jSchools">
+  <meta property="og:description" content="Take a friendly twelve-question coding quiz mixing ideas from Python, JavaScript, HTML &amp; CSS, C, C++, C#, Java, SQL and COBOL.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/learn.css">
+</head>
+<body class="page quiz-page" data-page="quiz-zone">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="languages.html">Languages</a><a href="how-to-learn.html">How to learn</a><a href="quiz-zone.html" aria-current="page">Quiz Zone</a><a href="code-lab.html">Code Lab</a>
+    </nav>
+    <div class="header-tools">
+      <button class="search-trigger" type="button" data-search-open>
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span class="search-trigger-label">Search</span><kbd>Ctrl K</kbd>
+      </button>
+      <span class="xp-pill" title="XP earned from completed lessons">
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg><span data-xp-count>0</span>&nbsp;XP
+      </span>
+      <button class="menu-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" data-nav-backdrop></div>
+<aside class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true" inert>
+  <p class="mobile-nav-label">Explore</p>
+  <a href="index.html">Home <span aria-hidden="true">→</span></a><a href="languages.html">Languages <span aria-hidden="true">→</span></a><a href="how-to-learn.html">How to learn <span aria-hidden="true">→</span></a><a href="quiz-zone.html" aria-current="page">Quiz Zone <span aria-hidden="true">→</span></a><a href="code-lab.html">Code Lab <span aria-hidden="true">→</span></a>
+  <p class="mobile-nav-label">Popular courses</p>
+  <a href="python/index.html">Python</a><a href="javascript/index.html">JavaScript</a><a href="web/index.html">HTML &amp; CSS</a><a href="cpp/index.html">C++</a><a href="csharp/index.html">C#</a><a href="java/index.html">Java</a>
+  <a class="btn btn-primary btn-block" href="languages.html">All languages</a>
+</aside>
+  <main id="main">
+<section class="page-hero page-hero-sky">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Quiz Zone</span></nav>
+    <span class="eyebrow"><span class="dot"></span>Brain boost</span>
+    <h1>The mixed-up coding quiz.</h1>
+    <p>Twelve questions. Nine languages. One friendly challenge. Pick an answer, learn from the explanation, and see how many you can get right.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container quiz-arena">
+    <div class="quiz-game" data-quiz-zone>
+      <div class="quiz-game-head">
+        <span data-quiz-count>Question 1 of 12</span>
+        <span class="quiz-score" data-quiz-score>Score 0</span>
+      </div>
+      <div class="quiz-progress-wrap">
+        <div class="progress-track"><div class="progress-fill" data-quiz-progress></div></div>
+      </div>
+      <div data-quiz-body></div>
+    </div>
+    <p style="margin-top:1rem;color:var(--muted);font-size:.86rem;text-align:center">Your score is just for fun. Nothing is saved or sent anywhere.</p>
+
+    <div class="tool-grid" style="margin-top:2.5rem">
+      <article class="tool-card tool-card-quiz" style="min-height:210px">
+        <h2>Learn it first</h2>
+        <p>Every quiz question links back to a real idea. If one surprised you, dive into a course and explore it properly.</p>
+        <a class="btn" href="languages.html">Browse courses <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tool-card tool-card-lab" style="min-height:210px">
+        <h2>Build something</h2>
+        <p>Quizzes strengthen memory. Projects build fluency. Open the Code Lab and make a page of your own.</p>
+        <a class="btn" href="code-lab.html">Open Code Lab <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 5 5-5 5M12 17h7"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="quizZoneData">[{"language": "Python", "question": "What does <code>print(\"Hi, coder!\")<\/code> display?", "options": ["Hi, coder!", "print", "Nothing", "An error"], "answer": 0, "explain": "The print function sends the text inside the quotes to the screen."}, {"language": "JavaScript", "question": "Which operator checks two values for an exact match of value and type?", "options": ["===", "==", "=", "=>"], "answer": 0, "explain": "Triple equals is the strict equality operator. It avoids surprising automatic type conversions."}, {"language": "HTML", "question": "Which element is the largest main heading on a page?", "options": ["<h1>", "<h6>", "<head>", "<title>"], "answer": 0, "explain": "Headings run from h1 (most important) to h6 (least important)."}, {"language": "CSS", "question": "Which property adds space inside an element, between its content and border?", "options": ["padding", "margin", "gap", "border-radius"], "answer": 0, "explain": "Padding is the cushion inside the border. Margin is the space outside it."}, {"language": "C", "question": "Where does a C program begin running?", "options": ["In main()", "In printf()", "At the last line", "In the file name"], "answer": 0, "explain": "The main function is the standard starting point for a C program."}, {"language": "C++", "question": "Which tool adds an item to the end of a std::vector?", "options": ["push_back()", "append_end()", "add_item()", "vector.last()"], "answer": 0, "explain": "push_back() grows the vector by adding a new item at the end."}, {"language": "C#", "question": "Which line writes text to the console in C#?", "options": ["Console.WriteLine(\"Hi\");", "print(\"Hi\");", "console.log(\"Hi\");", "System.out.println(\"Hi\");"], "answer": 0, "explain": "Console.WriteLine writes a line of text in C#. The other examples belong to other languages."}, {"language": "Java", "question": "Which method is the entry point of a Java program?", "options": ["public static void main(String[] args)", "function main()", "def main():", "Console.WriteLine()"], "answer": 0, "explain": "Java starts a program at its main method. The exact signature matters."}, {"language": "SQL", "question": "Which clause filters rows in a query?", "options": ["WHERE", "SELECT", "FROM", "ORDER BY"], "answer": 0, "explain": "WHERE is tested against each row. Only rows that satisfy the condition appear in the result."}, {"language": "COBOL", "question": "What does PIC X(10) describe?", "options": ["Ten character positions", "Ten whole numbers only", "A ten-line program", "A loop with ten repeats"], "answer": 0, "explain": "PIC X(10) defines a ten-character text field. COBOL pads shorter values with spaces."}, {"language": "General", "question": "What is an algorithm?", "options": ["A sequence of steps for solving a problem", "A type of computer screen", "A programming bug", "A music player"], "answer": 0, "explain": "An algorithm is a clear procedure. It does not have to involve a computer at all."}, {"language": "General", "question": "Your code shows an error. What is the calmest next step?", "options": ["Read the message and fix the first small problem", "Delete all your work", "Ignore it and add more features", "Assume the computer is broken"], "answer": 0, "explain": "Errors point to clues. Reading the message and changing one thing at a time is the effective debugging habit."}]</script>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+        <p>Big code adventures for curious kids. Learn real programming languages one tiny, friendly lesson at a time.</p>
+        <span class="footer-tag"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg> Free forever · No sign-up</span>
+      </div>
+      <div class="footer-column">
+        <h3>Popular courses</h3>
+        <ul><li><a href="python/index.html">Python</a></li><li><a href="javascript/index.html">JavaScript</a></li><li><a href="web/index.html">HTML &amp; CSS</a></li><li><a href="c/index.html">C</a></li><li><a href="cpp/index.html">C++</a></li></ul>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="languages.html">All languages</a></li>
+          <li><a href="how-to-learn.html">How to learn</a></li>
+          <li><a href="quiz-zone.html">Quiz Zone</a></li>
+          <li><a href="code-lab.html">Code Lab</a></li>
+          <li><a href="glossary.html">Coding glossary</a></li>
+          <li><a href="about.html">About jSchools</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>More courses</h3>
+        <ul><li><a href="csharp/index.html">C#</a></li><li><a href="java/index.html">Java</a></li><li><a href="sql/index.html">SQL</a></li><li><a href="cobol/index.html">COBOL</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> jSchools. Made for curious minds.</p>
+      <p>No cookies. No tracking. Just <span>code</span>.</p>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+  <div class="search-box">
+    <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+    <h2 class="sr-only" id="searchTitle">Search jSchools</h2>
+    <input id="searchInput" type="search" placeholder="Search lessons, languages, ideas…" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
+    <button class="search-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="search-body">
+    <p class="search-hint" id="searchHint">Popular starting points</p>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

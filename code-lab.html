@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Lab — live HTML, CSS and JavaScript playground — jSchools</title>
+  <meta name="description" content="Write and run HTML, CSS and JavaScript right in your browser. A free live coding playground for beginners, with nothing uploaded or shared.">
+  <meta name="theme-color" content="#fff9ee">
+  <meta property="og:title" content="Code Lab — live HTML, CSS and JavaScript playground — jSchools">
+  <meta property="og:description" content="Write and run HTML, CSS and JavaScript right in your browser. A free live coding playground for beginners, with nothing uploaded or shared.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/learn.css">
+</head>
+<body class="page lab-page" data-page="code-lab">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="languages.html">Languages</a><a href="how-to-learn.html">How to learn</a><a href="quiz-zone.html">Quiz Zone</a><a href="code-lab.html" aria-current="page">Code Lab</a>
+    </nav>
+    <div class="header-tools">
+      <button class="search-trigger" type="button" data-search-open>
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span class="search-trigger-label">Search</span><kbd>Ctrl K</kbd>
+      </button>
+      <span class="xp-pill" title="XP earned from completed lessons">
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg><span data-xp-count>0</span>&nbsp;XP
+      </span>
+      <button class="menu-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" data-nav-backdrop></div>
+<aside class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true" inert>
+  <p class="mobile-nav-label">Explore</p>
+  <a href="index.html">Home <span aria-hidden="true">→</span></a><a href="languages.html">Languages <span aria-hidden="true">→</span></a><a href="how-to-learn.html">How to learn <span aria-hidden="true">→</span></a><a href="quiz-zone.html">Quiz Zone <span aria-hidden="true">→</span></a><a href="code-lab.html" aria-current="page">Code Lab <span aria-hidden="true">→</span></a>
+  <p class="mobile-nav-label">Popular courses</p>
+  <a href="python/index.html">Python</a><a href="javascript/index.html">JavaScript</a><a href="web/index.html">HTML &amp; CSS</a><a href="cpp/index.html">C++</a><a href="csharp/index.html">C#</a><a href="java/index.html">Java</a>
+  <a class="btn btn-primary btn-block" href="languages.html">All languages</a>
+</aside>
+  <main id="main">
+<section class="page-hero page-hero-grape">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Code Lab</span></nav>
+    <span class="eyebrow"><span class="dot"></span>Live playground</span>
+    <h1>Your ideas. Right in the browser.</h1>
+    <p>Write HTML, CSS and JavaScript, then press Run. The preview updates instantly, and console messages appear below it. Everything stays in your browser.</p>
+    <span class="lab-hero-note"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Nothing is uploaded or shared</span>
+  </div>
+</section>
+
+<section class="lab-wrap">
+  <div class="container">
+    <div class="lab-toolbar">
+      <div class="lab-toolbar-left">
+        <span class="lab-status" data-lab-status><span class="status-dot"></span><span>Starter code loaded</span></span>
+      </div>
+      <div class="lab-toolbar-right">
+        <button class="btn btn-sm" type="button" data-lab-reset>Reset starter</button>
+        <button class="btn btn-primary btn-sm" type="button" data-lab-run><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"/></svg> Run code <span style="font-weight:700;font-size:.72rem;opacity:.7">Ctrl ↵</span></button>
+      </div>
+    </div>
+
+    <div class="lab-grid">
+      <div class="lab-panel editor-panel">
+        <div class="lab-panel-head">
+          <span class="lab-panel-title"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4 10.5 20"/></svg> Editor</span>
+          <div class="lab-tabs" role="tablist" aria-label="Editor files">
+            <button class="editor-tab" type="button" role="tab" id="tab-html" aria-selected="true" aria-controls="pane-html" data-editor-tab="html">HTML</button>
+            <button class="editor-tab" type="button" role="tab" id="tab-css" aria-selected="false" aria-controls="pane-css" tabindex="-1" data-editor-tab="css">CSS</button>
+            <button class="editor-tab" type="button" role="tab" id="tab-js" aria-selected="false" aria-controls="pane-js" tabindex="-1" data-editor-tab="js">JS</button>
+          </div>
+        </div>
+        <div class="editor-pane" id="pane-html" role="tabpanel" aria-labelledby="tab-html" data-editor-pane="html">
+          <label class="sr-only" for="labHtml">HTML code</label>
+          <textarea class="code-editor" id="labHtml" wrap="off" spellcheck="false">&lt;main class=&quot;card&quot;&gt;
+  &lt;span class=&quot;badge&quot;&gt;jSchools Code Lab&lt;/span&gt;
+  &lt;h1&gt;My Dream Pet&lt;/h1&gt;
+  &lt;p id=&quot;pet&quot;&gt;A tiny dragon who loves pizza.&lt;/p&gt;
+  &lt;button id=&quot;magic&quot; type=&quot;button&quot;&gt;Add sparkle&lt;/button&gt;
+&lt;/main&gt;</textarea>
+        </div>
+        <div class="editor-pane" id="pane-css" role="tabpanel" aria-labelledby="tab-css" data-editor-pane="css" hidden>
+          <label class="sr-only" for="labCss">CSS code</label>
+          <textarea class="code-editor" id="labCss" wrap="off" spellcheck="false">body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #fff8ec;
+  font-family: Arial, sans-serif;
+  color: #20264d;
+}
+
+.card {
+  max-width: 360px;
+  margin: 20px;
+  padding: 30px;
+  border: 3px solid #20264d;
+  border-radius: 24px;
+  background: #fffdf8;
+  box-shadow: 8px 8px 0 #20264d;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 2px solid #20264d;
+  border-radius: 999px;
+  background: #ffd447;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  color: #ff6f61;
+  margin: 18px 0 6px;
+}
+
+#pet {
+  font-size: 18px;
+  min-height: 50px;
+}
+
+button {
+  padding: 10px 18px;
+  border: 2px solid #20264d;
+  border-radius: 999px;
+  background: #32c6a4;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 #20264d;
+}
+
+button:hover {
+  background: #ffd447;
+}</textarea>
+        </div>
+        <div class="editor-pane" id="pane-js" role="tabpanel" aria-labelledby="tab-js" data-editor-pane="js" hidden>
+          <label class="sr-only" for="labJs">JavaScript code</label>
+          <textarea class="code-editor" id="labJs" wrap="off" spellcheck="false">const button = document.querySelector(&quot;#magic&quot;);
+const pet = document.querySelector(&quot;#pet&quot;);
+let sparkles = 0;
+
+button.addEventListener(&quot;click&quot;, () =&gt; {
+  sparkles++;
+  if (sparkles === 1) {
+    pet.textContent = &quot;A tiny dragon who loves pizza ✨&quot;;
+    console.log(&quot;First sparkle!&quot;);
+  } else {
+    pet.textContent = &quot;Sparkle level: &quot; + sparkles + &quot;!&quot;;
+    console.log(&quot;Sparkle level&quot;, sparkles);
+  }
+});</textarea>
+        </div>
+      </div>
+
+      <div class="lab-panel preview-panel">
+        <div class="lab-panel-head">
+          <span class="lab-panel-title"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.8 9h16.4M3.8 15h16.4M12 3.5c2.3 2.4 3.4 5.4 3.4 8.5S14.3 18.1 12 20.5C9.7 18.1 8.6 15.1 8.6 12S9.7 5.9 12 3.5Z"/></svg> Live preview</span>
+          <span class="pill pill-mint" style="font-size:.65rem">auto-updates</span>
+        </div>
+        <iframe id="labPreview" title="Live preview of your code" sandbox="allow-scripts"></iframe>
+        <div class="lab-console">
+          <div class="lab-console-bar">
+            <span>Console</span>
+            <button class="console-clear" type="button" data-console-clear>Clear</button>
+          </div>
+          <pre class="console-output" id="labConsoleOutput" aria-live="polite"></pre>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="sr-only">Code Lab tips</h2>
+    <div class="lab-tips">
+      <div class="lab-tip"><strong>Start with the HTML tab</strong>Change the heading or the pet's description. Then run and watch the preview.</div>
+      <div class="lab-tip"><strong>Use console.log()</strong>Print messages from JavaScript into the Console panel to see what your code is doing.</div>
+      <div class="lab-tip"><strong>Your work is saved</strong>Changes are stored in this browser automatically. Reset restores the starter project.</div>
+    </div>
+
+    <div class="tip-banner" style="margin-top:1.8rem">
+      <span class="tip-badge" aria-hidden="true">★</span>
+      <div>
+        <h3>No frameworks needed</h3>
+        <p>Everything here is plain HTML, CSS and JavaScript. That is the same foundation used by every website on the internet. Break it, fix it, make it yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+        <p>Big code adventures for curious kids. Learn real programming languages one tiny, friendly lesson at a time.</p>
+        <span class="footer-tag"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg> Free forever · No sign-up</span>
+      </div>
+      <div class="footer-column">
+        <h3>Popular courses</h3>
+        <ul><li><a href="python/index.html">Python</a></li><li><a href="javascript/index.html">JavaScript</a></li><li><a href="web/index.html">HTML &amp; CSS</a></li><li><a href="c/index.html">C</a></li><li><a href="cpp/index.html">C++</a></li></ul>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="languages.html">All languages</a></li>
+          <li><a href="how-to-learn.html">How to learn</a></li>
+          <li><a href="quiz-zone.html">Quiz Zone</a></li>
+          <li><a href="code-lab.html">Code Lab</a></li>
+          <li><a href="glossary.html">Coding glossary</a></li>
+          <li><a href="about.html">About jSchools</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>More courses</h3>
+        <ul><li><a href="csharp/index.html">C#</a></li><li><a href="java/index.html">Java</a></li><li><a href="sql/index.html">SQL</a></li><li><a href="cobol/index.html">COBOL</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> jSchools. Made for curious minds.</p>
+      <p>No cookies. No tracking. Just <span>code</span>.</p>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+  <div class="search-box">
+    <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+    <h2 class="sr-only" id="searchTitle">Search jSchools</h2>
+    <input id="searchInput" type="search" placeholder="Search lessons, languages, ideas…" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
+    <button class="search-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="search-body">
+    <p class="search-hint" id="searchHint">Popular starting points</p>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script><script src="assets/lab.js" defer></script>
+</body>
+</html>

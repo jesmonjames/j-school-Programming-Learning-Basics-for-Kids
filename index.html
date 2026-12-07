@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jSchools — Big code adventures for curious kids</title>
+  <meta name="description" content="Learn real programming languages one tiny, friendly lesson at a time. Free beginner courses in Python, JavaScript, HTML &amp; CSS, C, C++, C#, Java, SQL and COBOL for curious kids.">
+  <meta name="theme-color" content="#fff9ee">
+  <meta property="og:title" content="jSchools — Big code adventures for curious kids">
+  <meta property="og:description" content="Learn real programming languages one tiny, friendly lesson at a time. Free beginner courses in Python, JavaScript, HTML &amp; CSS, C, C++, C#, Java, SQL and COBOL for curious kids.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/learn.css">
+</head>
+<body class="page home-page" data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="languages.html">Languages</a><a href="how-to-learn.html">How to learn</a><a href="quiz-zone.html">Quiz Zone</a><a href="code-lab.html">Code Lab</a>
+    </nav>
+    <div class="header-tools">
+      <button class="search-trigger" type="button" data-search-open>
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span class="search-trigger-label">Search</span><kbd>Ctrl K</kbd>
+      </button>
+      <span class="xp-pill" title="XP earned from completed lessons">
+        <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg><span data-xp-count>0</span>&nbsp;XP
+      </span>
+      <button class="menu-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" data-nav-backdrop></div>
+<aside class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true" inert>
+  <p class="mobile-nav-label">Explore</p>
+  <a href="index.html" aria-current="page">Home <span aria-hidden="true">→</span></a><a href="languages.html">Languages <span aria-hidden="true">→</span></a><a href="how-to-learn.html">How to learn <span aria-hidden="true">→</span></a><a href="quiz-zone.html">Quiz Zone <span aria-hidden="true">→</span></a><a href="code-lab.html">Code Lab <span aria-hidden="true">→</span></a>
+  <p class="mobile-nav-label">Popular courses</p>
+  <a href="python/index.html">Python</a><a href="javascript/index.html">JavaScript</a><a href="web/index.html">HTML &amp; CSS</a><a href="cpp/index.html">C++</a><a href="csharp/index.html">C#</a><a href="java/index.html">Java</a>
+  <a class="btn btn-primary btn-block" href="languages.html">All languages</a>
+</aside>
+  <main id="main">
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><span aria-hidden="true">✦</span> Built for curious kids · ages 9+</span>
+      <h1>Big code adventures for <span class="squiggle">curious kids</span>.</h1>
+      <p class="hero-lead">Learn real programming languages one tiny, friendly lesson at a time. Build games, websites, apps and databases — no experience needed.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="python/intro.html">Start with Python <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-lg" href="languages.html">Explore 9 languages</a>
+      </div>
+      <div class="hero-note">
+        <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.7"/></svg> Free forever</span>
+        <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.7"/></svg> No sign-up</span>
+        <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.7"/></svg> Learn at your own pace</span>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="A code editor and Byte the friendly robot">
+      <div class="hero-blob" aria-hidden="true"></div>
+      <svg class="hero-spark hero-spark-one" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5 14.7 8.4 21.5 11l-6.8 2.6L12 20.5l-2.7-6.9L2.5 11l6.8-2.6L12 1.5Z"/></svg>
+      <svg class="hero-spark hero-spark-two" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5 14.7 8.4 21.5 11l-6.8 2.6L12 20.5l-2.7-6.9L2.5 11l6.8-2.6L12 1.5Z"/></svg>
+      <div class="hero-code">
+        <div class="hero-code-bar"><span></span><span></span><span></span><em>mission.py</em></div>
+        <pre><code>name = <span class="tok-string">&quot;future coder&quot;</span>
+power = <span class="tok-string">&quot;curiosity&quot;</span>
+
+<span class="tok-keyword">for</span> day <span class="tok-keyword">in</span> <span class="tok-function">range</span>(<span class="tok-number">3</span>):
+    <span class="tok-function">print</span>(<span class="tok-string">&quot;Keep coding,&quot;</span>, name)</code></pre>
+      </div>
+      <div class="float-card float-card-one"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg><div>Lesson complete!<small>+10 XP</small></div></div>
+      <div class="float-card float-card-two"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 5.6L19 10l-5.3 1.4L12 17l-1.7-5.6L5 10l5.3-1.4L12 3Z"/><path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg><div>72+ tiny lessons<small>Big ideas inside</small></div></div>
+      <div class="float-card float-card-three"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 5 5-5 5M12 17h7"/></svg><div>No install needed<small>Just curiosity</small></div></div>
+      <svg class="mascot" viewBox="0 0 260 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="130" cy="283" rx="86" ry="12" fill="#20264d" opacity=".16"/>
+  <path d="M130 53V33" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="130" cy="24" r="12" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <path d="M58 181c-19-10-28-27-24-48" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M202 181c20-11 29-30 24-52" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="31" cy="126" r="14" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <circle cx="230" cy="118" r="14" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <rect x="43" y="61" width="174" height="147" rx="53" fill="#FFFDF8" stroke="#20264d" stroke-width="6"/>
+  <path d="M74 183 112 153M186 183l-38-30" stroke="#E4DFD4" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <circle cx="96" cy="127" r="17" fill="#20264d"/>
+  <circle cx="164" cy="127" r="17" fill="#20264d"/>
+  <circle cx="101" cy="121" r="5" fill="white"/>
+  <circle cx="169" cy="121" r="5" fill="white"/>
+  <ellipse cx="77" cy="155" rx="13" ry="8" fill="#FF8FC7"/>
+  <ellipse cx="183" cy="155" rx="13" ry="8" fill="#FF8FC7"/>
+  <path d="M110 156c12 13 28 13 40 0" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="63" y="201" width="134" height="76" rx="30" fill="#32C6A4" stroke="#20264d" stroke-width="6"/>
+  <rect x="101" y="220" width="58" height="37" rx="10" fill="#FFFDF8" stroke="#20264d" stroke-width="4"/>
+  <path d="m130 226 7 13h-14l7-13Z" fill="#FF6F61"/>
+  <circle cx="112" cy="271" r="7" fill="#FFD447" stroke="#20264d" stroke-width="4"/>
+  <circle cx="148" cy="271" r="7" fill="#FFD447" stroke="#20264d" stroke-width="4"/>
+  <path d="M196 209c12-1 20-6 23-15" stroke="#32C6A4" stroke-width="10" stroke-linecap="round"/>
+</svg>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <p><span>One friendly robot.</span> Nine real languages. Zero boring bits.</p>
+    <div><span>No ads</span><span>No accounts</span><span>No tracking</span></div>
+  </div>
+</div>
+
+<section class="section" id="languages">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>The language menu</span>
+        <h2>Find your coding superpower</h2>
+        <p>Every course starts from zero and builds up in small steps. Pick the language that matches the things you want to make.</p>
+      </div>
+      <a class="btn btn-sm" href="languages.html">See every course <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="language-grid"><a class="lang-card" href="python/index.html" style="--accent:#2f6fde;--soft:#e8f1ff" data-course-card="python" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">Py</span>
+    <span class="lang-cat">Easy Starts</span>
+  </div>
+  <h3>Python</h3>
+  <p>Python reads almost like English and is used for games, AI, robots and space missions.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="javascript/index.html" style="--accent:#b8860b;--soft:#fff4bf" data-course-card="javascript" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">JS</span>
+    <span class="lang-cat">Easy Starts</span>
+  </div>
+  <h3>JavaScript</h3>
+  <p>JavaScript adds clicks, animations and clever behaviour to websites — and runs games and apps too.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="web/index.html" style="--accent:#d9532f;--soft:#ffe9e1" data-course-card="web" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">&lt;/&gt;</span>
+    <span class="lang-cat">Easy Starts</span>
+  </div>
+  <h3>HTML &amp; CSS</h3>
+  <p>HTML gives a page its structure. CSS gives it colour, spacing and personality.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="cpp/index.html" style="--accent:#0068a8;--soft:#e4f4ff" data-course-card="cpp" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">C++</span>
+    <span class="lang-cat">Game &amp; App Makers</span>
+  </div>
+  <h3>C++</h3>
+  <p>C++ is C with extra superpowers: objects, collections and tools for huge, fast projects.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="csharp/index.html" style="--accent:#7d2b8c;--soft:#f4e6f8" data-course-card="csharp" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">C#</span>
+    <span class="lang-cat">Game &amp; App Makers</span>
+  </div>
+  <h3>C#</h3>
+  <p>C# is a modern language used for Unity games, Windows apps, websites and much more.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="java/index.html" style="--accent:#c45b00;--soft:#fff0dc" data-course-card="java" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">J</span>
+    <span class="lang-cat">Game &amp; App Makers</span>
+  </div>
+  <h3>Java</h3>
+  <p>Java powers Android apps, Minecraft servers, banking systems and enormous enterprise software.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="sql/index.html" style="--accent:#0b7a8c;--soft:#e1f7f7" data-course-card="sql" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">SQL</span>
+    <span class="lang-cat">Data &amp; Business</span>
+  </div>
+  <h3>SQL</h3>
+  <p>SQL is the language of databases. It finds, sorts and summarises information hidden inside tables.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="cobol/index.html" style="--accent:#176b56;--soft:#e2f7ef" data-course-card="cobol" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">Cb</span>
+    <span class="lang-cat">Data &amp; Business</span>
+  </div>
+  <h3>COBOL</h3>
+  <p>COBOL has processed business data since 1959 and still keeps banks, airlines and governments moving.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a><a class="lang-card" href="c/index.html" style="--accent:#4a5fbf;--soft:#e9ecff" data-course-card="c" data-total="8">
+  <div class="lang-card-top">
+    <span class="lang-logo" aria-hidden="true">C</span>
+    <span class="lang-cat">Close to the Machine</span>
+  </div>
+  <h3>C</h3>
+  <p>C is fast, compact and close to the machine. It powers operating systems, games and gadgets.</p>
+  <div class="lang-card-bottom">
+    <span class="lang-meta"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H15v17h2.5a2.5 2.5 0 0 1 2.5 2.5v-17Z"/></svg> 8 lessons</span><span>Beginner</span></span>
+    <span class="lang-arrow" aria-hidden="true">→</span>
+  </div>
+  <div class="card-progress"><div class="card-progress-fill"></div></div>
+  <span class="card-progress-copy"></span>
+</a></div>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>Why it clicks</span>
+        <h2>Learning that feels like play</h2>
+        <p>No giant textbooks. No confusing jargon. Just clear explanations, real code you can read, and quick wins to keep you moving.</p>
+      </div>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 14H11l-1 8L19.5 9H13l0-7Z"/></svg></div>
+        <h3>Tiny lessons, big wins</h3>
+        <p>Each lesson takes about five minutes and teaches one idea properly. Perfect for a break between other things.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.7"/></svg></div>
+        <h3>Quiz yourself</h3>
+        <p>Quick, friendly questions at the end of every lesson. No timer, no pressure, and useful explanations every time.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 5 5-5 5M12 17h7"/></svg></div>
+        <h3>Try it live</h3>
+        <p>Open the Code Lab to edit HTML, CSS and JavaScript and see the result instantly — right inside your browser.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg></div>
+        <h3>Collect stars as you go</h3>
+        <p>Mark lessons complete to earn XP. Your progress lives in this browser, so you can return without an account.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>How it works</span>
+        <h2>Three steps to your first project</h2>
+      </div>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <span class="step-number">1</span>
+        <h3>Pick a language</h3>
+        <p>Start with Python for friendly foundations, HTML & CSS for websites, or C# for games. There is no wrong first choice.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">2</span>
+        <h3>Learn one bite</h3>
+        <p>Read a short lesson, study a real example, and take the quick quiz. Stop whenever your brain needs a snack.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">3</span>
+        <h3>Build something</h3>
+        <p>Finish the course project, then change it to make it yours. Finished projects are proof that the ideas stuck.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section band-mint">
+  <div class="container peek-grid">
+    <div class="peek-copy">
+      <span class="eyebrow"><span class="dot"></span>A peek inside</span>
+      <h2>Short explanations. Real code. Zero fluff.</h2>
+      <p>Every lesson follows the same friendly rhythm: a big idea, a clear example, a useful warning and a tiny challenge.</p>
+      <ul class="peek-list">
+        <li>Ideas explained with everyday analogies.</li>
+        <li>Code examples with real output, not mystery boxes.</li>
+        <li>A quick quiz that explains every answer.</li>
+        <li>A challenge that gets you typing, not just reading.</li>
+      </ul>
+      <a class="btn btn-primary" href="python/variables.html">Try a full lesson <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="lesson-preview" aria-label="Preview of a variables lesson">
+      <p class="lesson-preview-tag">Python · Lesson 3</p>
+      <h3>Variables are labelled boxes</h3>
+      <p>They give names to values so your program can remember and reuse them.</p>
+      <div class="code-card">
+        <div class="code-card-head">
+          <span class="code-label"><span class="code-dots"><span></span><span></span><span></span></span> variables in action</span>
+        </div>
+        <pre><code>name = <span class="tok-string">&quot;Maya&quot;</span>
+age = <span class="tok-number">11</span>
+<span class="tok-function">print</span>(<span class="tok-string">&quot;Hi,&quot;</span>, name)
+<span class="tok-function">print</span>(<span class="tok-string">&quot;Age:&quot;</span>, age)</code></pre>
+      </div>
+      <p style="font-weight:800;margin-bottom:.45rem">What does the first print line show?</p>
+      <div class="preview-choices">
+        <div class="preview-choice">A. <span>name</span></div>
+        <div class="preview-choice is-correct">B. <span>Hi, Maya</span> <span aria-hidden="true">✓</span></div>
+        <div class="preview-choice">C. <span>Age: 11</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>More ways to play</span>
+        <h2>When you want to stretch your brain</h2>
+      </div>
+    </div>
+    <div class="tool-grid">
+      <article class="tool-card tool-card-quiz">
+        <h2>Quiz Zone</h2>
+        <p>A mixed challenge from every course. Twelve questions, instant feedback and absolutely no pressure.</p>
+        <a class="btn" href="quiz-zone.html">Take the quiz <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <div class="tool-art" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg></div>
+      </article>
+      <article class="tool-card tool-card-lab">
+        <h2>Code Lab</h2>
+        <p>A live HTML, CSS and JavaScript playground. Write, run, break things and try again. All inside your browser.</p>
+        <a class="btn" href="code-lab.html">Open the lab <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 5 5-5 5M12 17h7"/></svg></a>
+        <div class="tool-art" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4 10.5 20"/></svg></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <div class="mascot-banner">
+      <svg class="mascot-banner-robot" viewBox="0 0 260 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="130" cy="283" rx="86" ry="12" fill="#20264d" opacity=".16"/>
+  <path d="M130 53V33" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="130" cy="24" r="12" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <path d="M58 181c-19-10-28-27-24-48" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M202 181c20-11 29-30 24-52" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="31" cy="126" r="14" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <circle cx="230" cy="118" r="14" fill="#FFD447" stroke="#20264d" stroke-width="5"/>
+  <rect x="43" y="61" width="174" height="147" rx="53" fill="#FFFDF8" stroke="#20264d" stroke-width="6"/>
+  <path d="M74 183 112 153M186 183l-38-30" stroke="#E4DFD4" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <circle cx="96" cy="127" r="17" fill="#20264d"/>
+  <circle cx="164" cy="127" r="17" fill="#20264d"/>
+  <circle cx="101" cy="121" r="5" fill="white"/>
+  <circle cx="169" cy="121" r="5" fill="white"/>
+  <ellipse cx="77" cy="155" rx="13" ry="8" fill="#FF8FC7"/>
+  <ellipse cx="183" cy="155" rx="13" ry="8" fill="#FF8FC7"/>
+  <path d="M110 156c12 13 28 13 40 0" stroke="#20264d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="63" y="201" width="134" height="76" rx="30" fill="#32C6A4" stroke="#20264d" stroke-width="6"/>
+  <rect x="101" y="220" width="58" height="37" rx="10" fill="#FFFDF8" stroke="#20264d" stroke-width="4"/>
+  <path d="m130 226 7 13h-14l7-13Z" fill="#FF6F61"/>
+  <circle cx="112" cy="271" r="7" fill="#FFD447" stroke="#20264d" stroke-width="4"/>
+  <circle cx="148" cy="271" r="7" fill="#FFD447" stroke="#20264d" stroke-width="4"/>
+  <path d="M196 209c12-1 20-6 23-15" stroke="#32C6A4" stroke-width="10" stroke-linecap="round"/>
+</svg>
+      <div>
+        <h2>Hi, I'm Byte.</h2>
+        <p>I will be your coding buddy. I make mistakes too — that is how I learned to build things. Ready to make something brilliant?</p>
+      </div>
+      <a class="btn btn-primary" href="how-to-learn.html">How to learn <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+  <span class="brand-mark" aria-hidden="true"></span>
+  <span class="brand-word"><span class="j">j</span>Schools</span>
+  <span class="sr-only"> home</span>
+</a>
+        <p>Big code adventures for curious kids. Learn real programming languages one tiny, friendly lesson at a time.</p>
+        <span class="footer-tag"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.5 5.9.8-4.3 4.2 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.3l5.9-.8L12 3Z"/></svg> Free forever · No sign-up</span>
+      </div>
+      <div class="footer-column">
+        <h3>Popular courses</h3>
+        <ul><li><a href="python/index.html">Python</a></li><li><a href="javascript/index.html">JavaScript</a></li><li><a href="web/index.html">HTML &amp; CSS</a></li><li><a href="c/index.html">C</a></li><li><a href="cpp/index.html">C++</a></li></ul>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="languages.html">All languages</a></li>
+          <li><a href="how-to-learn.html">How to learn</a></li>
+          <li><a href="quiz-zone.html">Quiz Zone</a></li>
+          <li><a href="code-lab.html">Code Lab</a></li>
+          <li><a href="glossary.html">Coding glossary</a></li>
+          <li><a href="about.html">About jSchools</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>More courses</h3>
+        <ul><li><a href="csharp/index.html">C#</a></li><li><a href="java/index.html">Java</a></li><li><a href="sql/index.html">SQL</a></li><li><a href="cobol/index.html">COBOL</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> jSchools. Made for curious minds.</p>
+      <p>No cookies. No tracking. Just <span>code</span>.</p>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+  <div class="search-box">
+    <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+    <h2 class="sr-only" id="searchTitle">Search jSchools</h2>
+    <input id="searchInput" type="search" placeholder="Search lessons, languages, ideas…" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
+    <button class="search-close" type="button" data-search-close aria-label="Close search">×</button>
+  </div>
+  <div class="search-body">
+    <p class="search-hint" id="searchHint">Popular starting points</p>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+  <script src="assets/search-index.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
