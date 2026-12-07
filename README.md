@@ -25,7 +25,7 @@ jSchools is a free, kid-friendly programming site for roughly ages 9–14. It te
 No build step is needed to use the finished site. To serve it locally:
 
 ```powershell
-cd jschools
+cd j-school-Programming-Learning-Basics-for-Kids
 python -m http.server 8000
 ```
 
@@ -38,7 +38,7 @@ You can also double-click `index.html` to browse from disk. Relative paths make 
 The site is generated from the Python content files in this folder. Python 3.10+ is the only requirement; no third-party packages are used.
 
 ```powershell
-cd jschools
+cd j-school-Programming-Learning-Basics-for-Kids
 python build.py
 ```
 
