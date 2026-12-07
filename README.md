@@ -4,6 +4,8 @@
 
 jSchools is a free, kid-friendly programming site for roughly ages 9–14. It teaches real languages in short, readable lessons with quizzes, projects and a browser-based code playground. Everything is plain HTML, CSS and JavaScript — no frameworks, no build tools for the browser, no accounts and no tracking.
 
+**Live site:** <https://jschool-one.vercel.app/>
+
 ## What's included
 
 - **9 courses / 72 lessons**
